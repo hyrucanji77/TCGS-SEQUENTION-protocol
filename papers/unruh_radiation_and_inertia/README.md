@@ -2,11 +2,20 @@
 
 Henry Arellano-Peña · Version 2 · 16 December 2026
 
-This directory contains the source transcript and numerical checks for *Does Unruh Radiation Generate Inertia? Momentum uncertainty, horizon distance and the Planck mass*. It is independent of the other studies in this repository.
+This directory contains the source links and numerical checks for *Does Unruh Radiation Generate Inertia? Momentum uncertainty, horizon distance and the Planck mass*. It is independent of the other studies in this repository.
 
 ## Source record
 
-[Unruh_radiation.txt](Unruh_radiation.txt) is the undated transcript attributed to M. E. McCulloch in reference [1]. The timestamps run from 0:07 to 8:37. The copy preserves the supplied wording, transcription errors, timestamps and line endings. The transcript contains no verified episode title, release date or recording URL. The article uses a descriptive title in brackets. Consult the timed passages for the speaker’s statements and the equations of the paper for their mathematical reconstruction.
+Mike McCulloch, [*Unruh Radiation Makes Mass*](https://www.youtube.com/watch?v=t88Ffa1RqPA), Mike McCulloch YouTube channel, 16 December 2026, 8 min 54 s. Reference [1] cites this presentation. Its YouTube transcript has 66 timestamped entries from 0:07 to 8:37. The equations in the article reconstruct the argument from the sequence of claims. The captions contain transcription errors in several technical terms.
+
+| Table 1 | Passage |
+|---|---|
+| [0:38–2:47](https://www.youtube.com/watch?v=t88Ffa1RqPA&t=38s) | Acceleration and the rear horizon |
+| [2:48–3:43](https://www.youtube.com/watch?v=t88Ffa1RqPA&t=168s) | Magnitude of the thermal effect |
+| [3:43–4:42](https://www.youtube.com/watch?v=t88Ffa1RqPA&t=223s) | From momentum spread to impulse |
+| [4:42–5:44](https://www.youtube.com/watch?v=t88Ffa1RqPA&t=282s) | Half a Planck length and the assigned duration |
+| [5:51–6:59](https://www.youtube.com/watch?v=t88Ffa1RqPA&t=351s) | Horizon distance and the assigned position spread |
+| [6:59–8:37](https://www.youtube.com/watch?v=t88Ffa1RqPA&t=419s) | Inertial response and the Planck mass |
 
 ## Reproduce the calculations
 
@@ -27,10 +36,9 @@ The SHA-256 digests refer to the original bytes in the repository.
 
 | File | SHA-256 |
 |---|---|
-| `Unruh_radiation.txt` | `23e48c18bd9459e3e97d79cb90293f5b142aa63f25c66653af5598c0902e42dd` |
 | `verify.py` | `3e11085674d149bcbea2df53788a96ea45bd47ba25bc534cab12e85d2317c0b4` |
 | `verification_output.txt` | `3b2ac05e62dfaa5b47aa50fc27741f66d0a37ada8f2c5867390f231081864cba` |
 
 ## Attribution
 
-© 2026 Henry Arellano-Peña. The article and verification code are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The third-party transcript is excluded from that license. Rights in the source presentation remain with its respective rights holder.
+© 2026 Henry Arellano-Peña. The article and verification code are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source video and its captions retain their own rights and are excluded from that license.
