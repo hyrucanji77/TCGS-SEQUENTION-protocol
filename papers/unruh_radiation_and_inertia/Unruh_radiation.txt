@@ -1,0 +1,202 @@
+
+Transcript
+Search transcript
+0:07
+7 seconds
+Where does mass come from? Well, in my opinion, it comes from unreal radiation.
+0:12
+12 seconds
+And I'm going to try and explain that to you now.
+0:16
+16 seconds
+Hello, I'm Mike McCullik and welcome to my my podcast.
+0:20
+20 seconds
+So, unre radiation makes mass. Well, I said this a few years ago and since then a lot of critics have said that under
+0:29
+29 seconds
+radiation is too weak. What is what is under radiation? So when when you accelerate
+0:38
+38 seconds
+in any direction then and that's shown in this picture here. This shows a plank mass this box
+0:45
+45 seconds
+in the center which is accelerating to the right.
+0:49
+49 seconds
+Whenever anything accelerates like this, a wind horizon forms in the direction opposing the acceleration vector. So you
+0:57
+57 seconds
+can see that on the on the left here it is called wind horizon and that's that occurs because information from further
+1:05
+1 minute, 5 seconds
+away from that limited to the speed of light will never catch up with the object. So there's an effective horizon there.
+1:13
+1 minute, 13 seconds
+So a bit like a black hole event horizon but called a windler horizon. Now empty space is full of quantum particles forming in pairs recombining.
+1:25
+1 minute, 25 seconds
+But if you have a horizon in that empty space then imagine you have one of these pairs forming on the horizon. One of
+1:34
+1 minute, 34 seconds
+them will come out towards you and its pair will go out to conserve momentum in the other direction and it will be lost
+1:41
+1 minute, 41 seconds
+to you behind the horizon. So this means that whereas these virtual particles which form all the time like a quantum
+1:48
+1 minute, 48 seconds
+foam usually disappear again in this case the horizon has split them up so they can't recombine and so this horizon
+1:56
+1 minute, 56 seconds
+will produce a kind of radiation which is called unre radiation and it's it's a random radiation formed of all the
+2:04
+2 minutes, 4 seconds
+fields electromagnetic and all all the different kinds of fields
+2:10
+2 minutes, 10 seconds
+and what this means is that an accelerating body traveling through the same space will see this thermal
+2:19
+2 minutes, 19 seconds
+background radiation. Whereas a body traveling in at a constant speed or static although that really has no meaning.
+2:28
+2 minutes, 28 seconds
+Speed really has no meaning because what is it relative to? They will see no UNR radiation but the accelerated body will see UNR radiation. So this is the very
+2:37
+2 minutes, 37 seconds
+strange thing about under radiation that it's only seen by those who are accelerating. People in the same space just won't see it at all if they're not accelerating.
+2:48
+2 minutes, 48 seconds
+So what temperature is it? Well, the the formula for unary temperature is this one. So T is h a over 2 pi ck.
+2:58
+2 minutes, 58 seconds
+And the reason people have said that unreal radiation is too weak to do anything like inertial mass
+3:06
+3 minutes, 6 seconds
+is because in order to get a temperature of about a Kelvin from this formula, you have to have an object accelerate to
+3:14
+3 minutes, 14 seconds
+about 10 the 20 m/s which is at the very limit of our capability and
+3:21
+3 minutes, 21 seconds
+hasn't been done yet by by man. So, so that's why they they say it's too
+3:28
+3 minutes, 28 seconds
+weak. But I'm going to try and show you that this is simply not the case. It it is weak.
+3:35
+3 minutes, 35 seconds
+That is true. But the bodies it is acting on are incredibly small plank masses. And so even a weak force can
+3:43
+3 minutes, 43 seconds
+push them quite significantly. And I'll try and demonstrate that now. So I'm starting with the Heisenberg uncertainty
+3:51
+3 minutes, 51 seconds
+principle which is shown here. So the uncertainty momentum dp or delta p times the uncertainty in position delta x is
+4:00
+4 minutes
+uh roughly equal to well more than or equal to h bar over two where h bar is blank constant over 2 pi.
+4:10
+4 minutes, 10 seconds
+I'm now going to intro introduce Newton's second law to this. So I want to get rid of this pesky delta momentum.
+4:18
+4 minutes, 18 seconds
+So you can say that the force is equal to the differential of momentum with respect to time. So if we use finite
+4:26
+4 minutes, 26 seconds
+differences for this we can we can rewrite dp as uh force time delta t and then take the
+4:34
+4 minutes, 34 seconds
+t down onto the bottom of the right hand side. So you get this f= h bar over 2 delta x * delta t.
+4:42
+4 minutes, 42 seconds
+Then what is delta t? So this what I'm taking that as is
+4:50
+4 minutes, 50 seconds
+what actually what actually is happening here and it's shown in the diagram here is that there's a differential in the un radiation between the left and the right
+4:59
+4 minutes, 59 seconds
+of the plank mass which is shown by the square in the center. So in order for the plank mass to work out what's going on it needs to communicate between its
+5:08
+5 minutes, 8 seconds
+left and its right half. So I'm going to take the delta t as being the time it
+5:15
+5 minutes, 15 seconds
+takes for the left and right side of the plank mass to communicate with with each other.
+5:22
+5 minutes, 22 seconds
+So this is the distance divided by speed of light because information always travels at the speed of light or less.
+5:27
+5 minutes, 27 seconds
+And so d is half the plank length. So LP which is a plank length divided by two. So we
+5:35
+5 minutes, 35 seconds
+get dt or delta t is lp over 2c. And we and we put that in then we get
+5:44
+5 minutes, 44 seconds
+f is h bar c over delta x times the plank length.
+5:51
+5 minutes, 51 seconds
+But so what is dx?
+5:54
+5 minutes, 54 seconds
+Well this this is actually a gradient between the the un radiation on the right side of the particle and what's on the left.
+6:04
+6 minutes, 4 seconds
+And what's happening with quantized inertia? What happens in contra is that the the fact that it's a window horizon
+6:11
+6 minutes, 11 seconds
+on the left damps this radiation and the shorter the distance between the object and the rind horizon the more it damps
+6:17
+6 minutes, 17 seconds
+it on the on the right you also get a kind of damping because of the cosmic horizon but I'm going to neglect this
+6:25
+6 minutes, 25 seconds
+just for today and I'm just going to consider the damping on the left and assume that there's no damping at all on the right so we have a gradient but it's
+6:32
+6 minutes, 32 seconds
+determined by the distance to the rental horizon dx is that distance. The shorter it is, the more quantum waves are damped
+6:41
+6 minutes, 41 seconds
+and the more that affects Heisenberg's uncertainty principle of dx in it. So I'm going to say that dx is the distance to the rental horizon because this is
+6:50
+6 minutes, 50 seconds
+the uncertainty in position on that side of the particle. So dx is uh c^2 a where a is acceleration of the object.
+6:59
+6 minutes, 59 seconds
+[clears throat] And if we put that in we get this formula. We get f is h bar over 2 cp. So LP being the plank length times A.
+7:10
+7 minutes, 10 seconds
+[clears throat] And this looks very much like Newton's second law, doesn't it?
+7:14
+7 minutes, 14 seconds
+Which is not surprising because we put it in a few steps back. But what is interesting is that the numerical value of the bracket is the plank mass.
+7:26
+7 minutes, 26 seconds
+And of course this this all um comes out from the the mathematics.
+7:32
+7 minutes, 32 seconds
+But the interesting thing is that it shows that Heisenberg's uncertainty principle is consistent with quantized
+7:39
+7 minutes, 39 seconds
+inertia and Newton's second law and all these things. If if we assume that we're working at the level of a plank mass,
+7:47
+7 minutes, 47 seconds
+which makes sense as well because this is the largest mass you can have that's still affected by quantum mechanics.
+7:55
+7 minutes, 55 seconds
+Anything bigger than that, quantum mechanics becomes less dominant.
+8:01
+8 minutes, 1 second
+So yes, H bar over CLP if you work all these numbers out it you get 2 * 10us 8 kilograms which is the plank mass.
+8:12
+8 minutes, 12 seconds
+So yes, my contention with this video is that indeed unner radiation is powerful
+8:19
+8 minutes, 19 seconds
+enough to produce what we know as inertial mass as assuming that you you assume that the
+8:27
+8 minutes, 27 seconds
+quantum process involved is working on plank masses which is perfectly reasonable because plank masses are affected by by quantum effects.
+8:37
+8 minutes, 37 seconds
+Okay. So, I hope you've enjoyed this this short and I look forward to seeing you next time. Goodbye.
+Sync to video time
